@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>郝山川 · AI 内容创作与提效助理作品集</title>
+  <meta name="description" content="个人作品集 — 专注于 AI 视觉叙事与分镜、AI 工作流提效与快速原型搭建。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- 背景装饰光晕 -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- 1. 顶部导航栏 -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="返回顶部">
+        <span class="brand-dot"></span>
+        <span class="brand-name">郝山川</span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a href="#about" class="nav-link">关于我</a>
+        <a href="#capabilities" class="nav-link">核心能力</a>
+        <a href="#projects" class="nav-link">精选作品</a>
+        <a href="#contact" class="nav-link">联系方式</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅色主题" title="切换深色 / 浅色模式">
+          <!-- 太阳图标（深色模式下显示，点击切浅色） -->
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- 月亮图标（浅色模式下显示，点击切深色） -->
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. 首屏展示 & 关于我 -->
+    <section class="hero section" id="about">
+      <div class="container hero-inner">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>Open to Work · 随时可到岗 / 远程协作</span>
+        </div>
+
+        <h1 class="hero-title">
+          你好，我是 <span class="text-gradient">郝山川</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          AI 内容创作与提效助理求职者
+        </p>
+
+        <p class="hero-bio">
+          擅长把复杂的业务想法转化为高质感的视觉表达与可复用的自动化工作流。熟练结合
+          <strong>Gemini</strong>、<strong>Antigravity</strong> 等新一代 AI 工具链，从分镜策划、批量内容生成到轻量级交互原型快速落地，帮助团队显著缩短从灵感到交付的周期。
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>查看作品</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 5l7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#contact" class="btn btn-secondary">联系我</a>
+        </div>
+
+        <div class="hero-metrics" aria-label="个人亮点概览">
+          <div class="metric-item">
+            <span class="metric-value">3x+</span>
+            <span class="metric-label">内容策划与出稿提效</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">SOP 化</span>
+            <span class="metric-label">提示词与工作流沉淀</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">0 → 1</span>
+            <span class="metric-label">小时级交互原型交付</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 核心能力（3列卡片） -->
+    <section class="section" id="capabilities">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">CORE CAPABILITIES</span>
+          <h2 class="section-title">核心能力</h2>
+          <p class="section-desc">围绕「内容创意 × 流程自动化 × 快速验证」构建的 AI 实战能力矩阵。</p>
+        </div>
+
+        <div class="grid-3">
+          <!-- 能力 1 -->
+          <article class="card capability-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <path d="M8 21h8M12 17v4M7 8l3 2-3 2V8zM14 9h3M14 12h2"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">AI 视觉叙事与分镜</h3>
+            <p class="card-text">
+              从脚本拆解、角色与画风一致性控制到完整分镜表输出，把抽象文案转化为节奏清晰、可直接投入制作的视觉方案。
+            </p>
+            <ul class="tag-list">
+              <li>脚本拆解与镜头语言</li>
+              <li>风格一致性控制</li>
+              <li>图文 / 短视频分镜</li>
+            </ul>
+          </article>
+
+          <!-- 能力 2 -->
+          <article class="card capability-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+            </div>
+            <h3 class="card-title">AI 工作流提效</h3>
+            <p class="card-text">
+              针对资料搜集、多平台文案改写、结构化整理与质检等高频环节，设计标准化 Prompt 模板与自动化流水线，减少重复劳动。
+            </p>
+            <ul class="tag-list">
+              <li>结构化 Prompt 工程</li>
+              <li>多平台内容批处理</li>
+              <li>团队 SOP 文档沉淀</li>
+            </ul>
+          </article>
+
+          <!-- 能力 3 -->
+          <article class="card capability-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+                <line x1="14" y1="4" x2="10" y2="20"></line>
+              </svg>
+            </div>
+            <h3 class="card-title">快速原型搭建</h3>
+            <p class="card-text">
+              借助 AI 编程协同工具，将活动落地页、内部提效小工具或产品概念快速构建为可交互网页原型，直观验证想法并降低沟通成本。
+            </p>
+            <ul class="tag-list">
+              <li>响应式网页原型</li>
+              <li>轻量提效小工具</li>
+              <li>极速部署与上线</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 精选作品（卡片网格，预留3个位置，点击弹出详情 Modal） -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">SELECTED WORKS</span>
+          <h2 class="section-title">精选作品</h2>
+          <p class="section-desc">点击任意作品卡片，查看完整的项目背景、执行流程、工具栈与复盘总结。</p>
+        </div>
+
+        <div class="grid-3 projects-grid" id="projectsGrid">
+          <!-- 作品 1 -->
+          <article
+            class="card project-card"
+            tabindex="0"
+            role="button"
+            aria-haspopup="dialog"
+            data-project-id="project-1"
+            aria-label="查看作品详情：AI 短剧 01 · 井盖与肥鯮"
+          >
+            <div class="project-cover cover-gradient-1">
+              <span class="cover-badge">01 · AI 短剧</span>
+              <img src="./images/drama1-cover.jpeg" alt="AI 短剧 01 井盖与肥鯮开场画面" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">角色一致性 · 9 幕完整短剧</div>
+              <h3 class="card-title">AI 短剧 01：《井盖与肥鯮》</h3>
+              <p class="card-text">
+                独立完成角色立绘设定、9 幕剧情分镜生图、BGM 卡点剪辑与 4 段视频合成的完整 AI 短剧成品。
+              </p>
+              <div class="project-footer">
+                <div class="mini-tools">
+                  <span>AI 绘图</span>
+                  <span>图生视频</span>
+                </div>
+                <span class="view-detail">查看详情 →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 作品 2 -->
+          <article
+            class="card project-card"
+            tabindex="0"
+            role="button"
+            aria-haspopup="dialog"
+            data-project-id="project-2"
+            aria-label="查看作品详情：AI 短剧 02 · 魔界宫殿朝堂整活"
+          >
+            <div class="project-cover cover-gradient-2">
+              <span class="cover-badge">02 · AI 短剧</span>
+              <img src="./images/drama2-cover.jpg" alt="AI 短剧 02 魔界宫殿开场画面" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">18 幕分镜 · 多角色群像</div>
+              <h3 class="card-title">AI 短剧 02：《魔界宫殿朝堂》</h3>
+              <p class="card-text">
+                包含 7 名固定角色站位与音色约束的 18 幕古风玩梗短剧，完成剧本分镜表、可灵动态生成与补帧成片。
+              </p>
+              <div class="project-footer">
+                <div class="mini-tools">
+                  <span>Kling 可灵</span>
+                  <span>分镜脚本</span>
+                </div>
+                <span class="view-detail">查看详情 →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 作品 3 -->
+          <article
+            class="card project-card"
+            tabindex="0"
+            role="button"
+            aria-haspopup="dialog"
+            data-project-id="project-3"
+            aria-label="查看作品详情：AI 短剧结构化分镜与提示词工作流"
+          >
+            <div class="project-cover cover-gradient-3">
+              <span class="cover-badge">03 · 工作流沉淀</span>
+              <img src="./images/drama2-scene2.jpeg" alt="多角色分镜与朝堂群像画面" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-meta">SOP 模板 · 快速原型</div>
+              <h3 class="card-title">AI 短剧分镜脚本与提效工作流</h3>
+              <p class="card-text">
+                沉淀出「人物锚定 + 音色规范 + 时间轴景别分镜表 + 音效约束」标准化模板，并快速搭建响应式作品集站点。
+              </p>
+              <div class="project-footer">
+                <div class="mini-tools">
+                  <span>Gemini</span>
+                  <span>Antigravity</span>
+                </div>
+                <span class="view-detail">查看详情 →</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 底部联系方式 -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="section-header">
+            <span class="section-eyebrow">GET IN TOUCH</span>
+            <h2 class="section-title">期待与你进一步交流</h2>
+            <p class="section-desc">
+              如果您正在寻找兼具审美敏感度与 AI 落地执行力的内容/提效伙伴，欢迎随时通过以下方式联系我。
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <!-- 邮箱 -->
+            <div class="contact-item">
+              <div class="contact-info">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">电子邮箱 · Email</div>
+                  <div class="contact-value" id="emailValue">1522915045@qq.com</div>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="btn-copy"
+                data-copy-target="1522915045@qq.com"
+                data-copy-label="邮箱地址"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span class="copy-btn-text">一键复制</span>
+              </button>
+            </div>
+
+            <!-- 微信号 -->
+            <div class="contact-item">
+              <div class="contact-info">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                    <path d="M8 12h.01M12 12h.01M16 12h.01"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">微信号 · WeChat（备注来意）</div>
+                  <div class="contact-value" id="wechatValue">EC726EC</div>
+                </div>
+              </div>
+              <button
+                type="button"
+                class="btn-copy"
+                data-copy-target="EC726EC"
+                data-copy-label="微信号"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span class="copy-btn-text">一键复制</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear">2027</span> 郝山川 · Built with Pure HTML, CSS &amp; JS.</p>
+      <a href="#top" class="back-to-top">返回顶部 ↑</a>
+    </div>
+  </footer>
+
+  <!-- 作品详情弹窗 (Modal) -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-panel" role="document">
+      <button class="modal-close" id="modalClose" type="button" aria-label="关闭作品详情弹窗">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-scroll">
+        <!-- 弹窗封面图占位符（若有真实图片可在 script.js 的 imageUrl 填入图片路径） -->
+        <div class="modal-cover" id="modalCover">
+          <div class="cover-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <circle cx="8.5" cy="8.5" r="1.5"></circle>
+              <path d="M21 15l-5-5L5 21"></path>
+            </svg>
+            <span id="modalCoverHint">作品封面图占位符 · 可在 script.js 中替换为真实截图路径</span>
+          </div>
+        </div>
+
+        <div class="modal-content">
+          <div class="modal-category" id="modalCategory">类别</div>
+          <h3 class="modal-title" id="modalTitle">作品标题</h3>
+
+          <div class="modal-block">
+            <h4 class="modal-block-title">项目背景</h4>
+            <p class="modal-block-text" id="modalBackground"></p>
+          </div>
+
+          <div class="modal-block">
+            <h4 class="modal-block-title">我的工作流程</h4>
+            <ol class="modal-workflow" id="modalWorkflow"></ol>
+          </div>
+
+          <div class="modal-block">
+            <h4 class="modal-block-title">用到的工具</h4>
+            <div class="modal-tools" id="modalTools"></div>
+          </div>
+
+          <div class="modal-block modal-summary-box">
+            <h4 class="modal-block-title">效果总结</h4>
+            <p class="modal-block-text" id="modalOutcome"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 复制成功轻量提示 (Toast) -->
+  <div class="toast" id="copyToast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+    <span id="toastMessage">已复制到剪贴板</span>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
